@@ -1,0 +1,64 @@
+# Simulation Output
+
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# Executables
+
+*.out
+*.exe
+
+# Object Files
+
+*.o
+*.obj
+
+# Log Files
+
+*.log
+
+# Temporary Files
+
+*.tmp
+*.bak
+*.swp
+
+# GTKWave Session Files
+
+*.gtkw
+
+# Yosys Intermediate Files
+
+*.dot
+*.json
+*.ilang
+
+# Generated Images (optional)
+
+# Uncomment if you don't want generated images in Git
+
+# *.png
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/
+
+# Build Directories
+
+build/
+bin/
+
+# Python Cache
+
+**pycache**/
+
+# Backup Files
+
+*~
